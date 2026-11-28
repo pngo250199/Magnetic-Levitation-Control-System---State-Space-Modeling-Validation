@@ -1,4 +1,4 @@
-# EE210 Magnetic Levitation State-Space Control
+# Magnetic Levitation State-Space Control Small Project
 
 This project applies linear systems and state-space control theory to a magnetic levitation (MagLev) ball system. The objective is to model the nonlinear dynamics, linearize the system around a hovering operating point, analyze its properties, and design a state-feedback controller that stabilizes the ball.
 
